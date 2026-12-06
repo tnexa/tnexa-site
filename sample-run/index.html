@@ -80,6 +80,23 @@
     <p class="note">This is a historical example. Changes after this run made Step 1 start with the founder’s
       own list and organise the goals into a hierarchy.</p>
 
+    <h2>Illustrative handoff from use case to code</h2>
+    <p>This example takes candidate goal 6, keeping a specification linked to its tests, and shows how
+      it could move into implementation. The recorded run above covers idea clarification.</p>
+    <h3>Use case: Revise a behaviour rule</h3>
+    <p>A developer saves a change to an existing rule. The tool stores the new revision and marks each linked
+      acceptance test as needing review. Unrelated tests retain their status. If the rule has no linked tests,
+      the tool still saves the revision and reports that the rule has no test coverage.</p>
+    <h3>BDD scenario: A linked test needs review</h3>
+    <p><b>Given</b> a rule is linked to a passing acceptance test,<br>
+      <b>when</b> the developer saves a change to the rule,<br>
+      <b>then</b> the tool saves the new revision and marks that test as needing review.</p>
+    <h3>TDD implementation</h3>
+    <p>Write a failing test for the revision and status change. Add the smallest implementation that
+      makes it pass, then refactor with the tests passing. Take the no-linked-tests path through the
+      same cycle once that scenario is agreed.</p>
+    <p>The founder approves the use case and scenarios, then checks that the implemented behaviour matches them.</p>
+
     <p><a href="/bddtotdd/">← Back to BDDtoTDD</a></p>
   </main>
 
