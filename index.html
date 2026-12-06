@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>TNExa — software products built with AI</title>
-<meta name="description" content="TNExa is a one-person software startup in Da Nang, Vietnam, building mobile apps for Apple platforms. We build software products with AI: AI produces the specifications, tests and code, and the founder makes the decisions.">
+<meta name="description" content="TNExa is a one-person software startup in Da Nang, Vietnam, building mobile apps for Apple platforms. The founder defines product vision and requirements. AI carries out the engineering work, from behaviour specifications to test-driven implementation and review.">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/style.css">
 <style>
@@ -37,10 +37,9 @@
     <div class="hero">
       <span class="eyebrow">Da Nang, Vietnam · since 2026</span>
       <h1>We build software products with AI.</h1>
-      <p class="lead">TNExa is a one-person software startup building mobile apps, starting with Apple platforms. AI
-        produces 100% of our specifications, tests and
-        code; the founder makes every decision. This is not vibe coding: every product goes through a
-        defined process, from agreed behaviour to tests to code, so what ships is what was meant.</p>
+      <p class="lead">TNExa is a one-person software startup building mobile apps, starting with Apple platforms. Our founder
+        defines the vision and requirements. AI carries out the engineering work, from specifying behaviour to
+        implementing features with test-driven development and reviewing the code. The founder verifies and approves each stage.</p>
       <div class="actions">
         <a class="btn" href="#products">Our products</a>
         <a class="btn ghost" href="#how">How we work</a>
@@ -66,8 +65,8 @@
       <div class="grid">
         <div class="card">
           <b><a href="/bddtotdd/">BDDtoTDD</a></b>
-          <p>Our foundation tool. It takes a raw product idea to a behaviour specification, a domain model and a
-            test structure before any code is written. Every TNExa product goes through it.</p>
+          <p>Our foundation tool for turning a product idea into use cases, BDD scenarios, a domain model and a
+            proposed test structure. Those artefacts guide the coding agent during TDD implementation.</p>
           <div class="meta">In design · step 1 runs on Claude</div>
         </div>
         <div class="card">
@@ -113,14 +112,14 @@
             Use cases describe the main flow, alternative paths and failures. BDD scenarios capture the
             expected behaviour in concrete examples that guide acceptance tests and inform the domain model.
             BDDtoTDD hands the behaviour specification and proposed test structure to Claude Code for implementation.
-            <a href="/sample-run/">See a real run →</a></p>
+            <a href="/sample-run/">See the idea-clarification demo</a></p>
         </div>
       </div>
       <h3 style="margin-top:36px;font-size:18px">What we're building with Claude</h3>
       <p class="section-lead">Claude is in every step of that path. Here is where, concretely.</p>
       <div class="grid">
         <div class="card"><b>BDDtoTDD on Claude</b><p>Claude interviews the founder and drafts each artifact: goals,
-          impact map, stories, examples, BDD scenarios, domain model, test structure. Step 1 already runs on Claude
+          impact maps, stories, examples, use cases, BDD scenarios, domain models and a proposed test structure. Step 1 already runs on Claude
           on real ideas; the next move is the Claude API.</p></div>
         <div class="card"><b>Test-first implementation with Claude Code</b><p>Claude Code writes a failing test for
           the next piece of behaviour, makes the smallest code change that passes it, and refactors while
